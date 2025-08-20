@@ -1,0 +1,42 @@
+{
+  "beverages": [
+    {
+      "name": "Coca-Cola",
+      "price": 1.5,
+      "calories": 140,
+      "expiry": "2025-01-01"
+    },
+    {
+      "name": "Orange Juice",
+      "price": 2.0,
+      "calories": 110,
+      "expiry": "2024-12-10"
+    },
+    {
+      "name": "Lemon Soda",
+      "price": 1.2,
+      "calories": 120,
+      "expiry": "2024-11-15"
+    }
+  ],
+  "dairy": [
+    {
+      "name": "Milk",
+      "price": 1.0,
+      "calories": 103,
+      "expiry": "2024-08-01"
+    },
+    {
+      "name": "Cheese",
+      "price": 2.5,
+      "calories": 113,
+      "expiry": "2024-09-15"
+    },
+    {
+      "name": "Yogurt",
+      "price": 1.8,
+      "calories": 59,
+      "expiry": "2024-08-20"
+    }
+  ]
+}
